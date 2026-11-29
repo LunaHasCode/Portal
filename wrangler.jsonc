@@ -4,6 +4,10 @@
   "main": "src/index.ts",
   "compatibility_date": "2026-11-29",
   "workers_dev": true,
+  "vars": {
+    "APP_ORIGIN": "https://asst.woofybark.wtf",
+    "DISCORD_REDIRECT_URI": "https://asst.woofybark.wtf/api/auth/callback/discord"
+  },
   "preview_urls": false,
   "observability": { "enabled": true },
   "assets": {
