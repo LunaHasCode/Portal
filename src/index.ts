@@ -227,7 +227,8 @@ async function handle(request: Request, env: Env): Promise<Response> {
 
   if (path === "/app" || path === "/app/") {
     if (!(await currentUser(request, env))) return redirect("/");
-    return env.ASSETS.fetch(new Request(new URL("/app.html", request.url), request));
+    const app = await env.ASSETS.fetch(new Request(new URL("/app.html", request.url), { headers: request.headers }));
+    return response(app.body, app.status, app.headers);
   }
 
   if (path === "/app.html" && !(await currentUser(request, env))) {
