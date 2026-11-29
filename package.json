@@ -1,0 +1,18 @@
+{
+  "name": "the-office-portal",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "db:local": "wrangler d1 migrations apply portal-db --local",
+    "db:remote": "wrangler d1 migrations apply portal-db --remote"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20261129.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.50.0"
+  }
+}
