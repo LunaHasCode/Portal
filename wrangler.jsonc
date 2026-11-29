@@ -18,7 +18,7 @@
   "d1_databases": [{
     "binding": "DB",
     "database_name": "portal-db",
-    "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+    "database_id": "3550bf95-60ca-4dfb-add3-ff68a599cde3",
     "migrations_dir": "migrations"
   }]
 }
